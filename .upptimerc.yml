@@ -15,6 +15,8 @@ sites:
     url: https://element.depoze.xyz
   - name: Matrix
     url: https://matrix.hzhang.xyz
+  - name: Piwigo
+    url: $PIWIGO
   - name: RSS
     url: https://rss.depoze.xyz
   - name: RSSHub
@@ -23,6 +25,8 @@ sites:
     url: https://status.depoze.xyz
   - name: Wakapi
     url: https://wakapi.depoze.xyz
+  - name: Wastebin
+    url: $PASTES
   - name: EF3E69F0
     url: $SECRET_SITE_EF3E69F0
 
